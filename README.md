@@ -243,3 +243,9 @@ Flow: the UI sends typed messages to the service worker. The worker opens or reu
 - **Google-style click handlers**: "Next" controls that use JavaScript without a URL are clicked and then awaited. If the page changes but the item list does not, the job stops after two pages with no new records.
 - **Sitemaps** are fetched from the service worker. Very large sitemaps are capped at 50 files and at your record and page limits.
 - **No cloud sync**: there is no backend. Use the Templates export to move configurations between machines.
+
+## License
+
+[MIT](LICENSE) © 2026 moukh-tari. You may use, copy, modify and distribute this project freely, as long as the copyright notice is kept. It comes with no warranty.
+
+Use it responsibly: follow each website's terms of service and robots.txt, and do not scrape personal data without a legal basis.

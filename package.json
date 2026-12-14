@@ -2,6 +2,7 @@
   "name": "smartscrape",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "SmartScrape - automated web data extraction Chrome extension (Manifest V3)",
   "type": "module",
   "scripts": {
