@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+  --color-ink: #1b2333;
+  --color-ink-2: #4a5568;
+  --color-ink-3: #718096;
+  --color-paper: #ffffff;
+  --color-surface: #f3f5f8;
+  --color-line: #e2e7ee;
+  --color-teal: #0e7c86;
+  --color-teal-dark: #0a5f67;
+  --color-teal-soft: #e6f2f3;
+  --color-amber: #e8962a;
+  --color-amber-soft: #fdf3e3;
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+  --color-violet: #6d28d9;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-surface text-ink antialiased; font-size: 14px; }
+.tnum { font-variant-numeric: tabular-nums; }
+
+:focus-visible { outline: 2px solid var(--color-teal); outline-offset: 2px; }
+
+.input {
+  @apply w-full rounded-md border border-line bg-paper px-3 py-2 text-sm text-ink placeholder:text-ink-3 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/20;
+}
+.input-sm { @apply px-2 py-1 text-[13px]; }
+.label { @apply mb-1 block text-[13px] font-medium text-ink-2; }
+.hint { @apply mt-1 text-xs text-ink-3; }
+
+.live-stripes {
+  background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,.28) 0 8px, transparent 8px 16px);
+  background-size: 22px 22px;
+  animation: stripes 1s linear infinite;
+}
+@keyframes stripes { to { background-position: 22px 0; } }
+@media (prefers-reduced-motion: reduce) { .live-stripes { animation: none; } }
+
+table.data th { @apply sticky top-0 z-10 border-b border-line bg-surface px-3 py-2 text-left text-xs font-semibold text-ink-2; }
+table.data td { @apply max-w-[320px] truncate border-b border-line px-3 py-2 align-top; }
+table.data tr:hover td { @apply bg-teal-soft/40; }

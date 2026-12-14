@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "SmartScrape",
+  "short_name": "SmartScrape",
+  "version": "1.0.0",
+  "description": "Automated, visual and resumable web data extraction. Data stays on your device.",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "SmartScrape",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "dashboard.html",
+    "open_in_tab": true
+  },
+  "permissions": ["storage", "unlimitedStorage", "scripting", "activeTab", "alarms", "notifications"],
+  "optional_host_permissions": ["*://*/*"]
+}
